@@ -1,13 +1,16 @@
 {
 	"name": "esbuild-plugin-glsl-minify",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "A GLSL plugin for esbuild.",
 	"homepage": "https://github.com/w8r/esbuild-plugin-glsl",
 	"main": "dist/index.cjs",
 	"types": "dist/types/index.d.ts",
 	"exports": {
-		"import": "./dist/index.js",
-		"require": "./dist/index.cjs"
+		".": {
+			"types": "./dist/types/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs"
+		}
 	},
 	"type": "module",
 	"sideEffects": false,
