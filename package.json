@@ -1,6 +1,6 @@
 {
 	"name": "esbuild-plugin-glsl-minify",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"description": "A GLSL plugin for esbuild.",
 	"homepage": "https://github.com/w8r/esbuild-plugin-glsl",
 	"main": "dist/index.cjs",
